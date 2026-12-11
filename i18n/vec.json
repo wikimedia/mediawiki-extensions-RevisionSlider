@@ -1,8 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
-	"revisionslider-toggle-label": "Navega in tel istorego in manjiera interativa"
+	"revisionslider-preference-disable": "No mostrar el cursore de łe revixion",
+	"revisionslider-desc": "Mostra un cursore par sełesionar e confrontar revixion inte na pàjina de difarense",
+	"revisionslider-toggle-label": "Navega in tel istorego in manjiera interativa",
+	"revisionslider-page-size": "$1 {{PLURAL:$2|byte}}",
+	"revisionslider-change-size": "$1 {{PLURAL:$3|byte}}",
+	"revisionslider-label-date": "Data",
+	"revisionslider-label-page-size": "Dimension de ła pàjina",
+	"revisionslider-label-change-size": "Difarensa de dimension",
+	"revisionslider-label-comment": "Ojeto de’l canbio",
+	"revisionslider-label-username": "{{GENDER:$1|Nome utensa}}",
+	"revisionslider-minoredit": "Sto cua el xe un canbio minor",
+	"revisionslider-loading-failed": "No se ga podesto cargar el cursore de łe revixion.",
+	"revisionslider-toggle-title-expand": "Verxi el cursore de łe revixion",
+	"revisionslider-toggle-title-collapse": "Strenzi el cursore de łe revixion",
+	"revisionslider-turn-on-auto-expand-title": "Slarga senpre el cursore de łe revixion",
+	"revisionslider-turn-off-auto-expand-title": "No slargar automaticamente el cursore de łe revixion",
+	"revisionslider-arrow-tooltip-newer": "Varda revixion pì nove",
+	"revisionslider-arrow-tooltip-older": "Varda revixion pì vècie",
+	"revisionslider-show-help-tooltip": "Mostra el testo de juto",
+	"revisionslider-help-dialog-slide1": "El cursore de łe revixion el te juta a navegar e confrontar łe revixion inte ła pàjina de difarense. El vien da na [//meta.wikimedia.org/wiki/WMDE_Technical_Wishes/RevisionSlider richiesta de ła comunità] inte ła łista de dexidèri tècneghi de ła comunità de łengua tedesca. I pareri i xe benvisti [//www.mediawiki.org/wiki/Extension_talk:RevisionSlider cua].",
+	"revisionslider-help-dialog-slide2": "Ogni bara ła raprexenta na revixion de ła pàjina. Łe bare sora łe mostra un aumento de dimension de ła pàjina, cuełe soto na ridusion. Inte l’imàjine, ła revixion 1 ła raprexenta contenuto xontà e ła revixion 2 contenuto cavà.",
+	"revisionslider-help-dialog-slide3a": "Par confrontar çerte revixion, sełesionałe co i do cursori cołorà.\n\nEl cursore sora el controła ła revixion pì nova, cueło soto ła pì vècia.\n\nSposta i cursori strasinàndołi o fando clic so ła łinea de’l cursore.",
+	"revisionslider-help-dialog-slide4": "Dòpara łe frece indrìo e vanti par scòrar ła cronołojia de łe revixion e mostrar revixion pì vècie e pì nove.",
+	"revisionslider-tutorial": "Guida a’l cursore de łe revixion",
+	"revisionslider-previous-dialog": "Indrìo",
+	"revisionslider-next-dialog": "Vanti",
+	"revisionslider-close-dialog": "Sara"
 }
