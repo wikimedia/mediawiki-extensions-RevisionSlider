@@ -3,10 +3,11 @@
 		"authors": [
 			"Bencemac",
 			"Dorgan",
-			"Tacsipacsi"
+			"Tacsipacsi",
+			"Dj"
 		]
 	},
-	"revisionslider-preference-disable": "Lapváltozat-csúszka kikapcsolása",
+	"revisionslider-preference-disable": "Lapváltozatcsúszka kikapcsolása",
 	"revisionslider-desc": "Egy csúszkát jelenít meg lapváltozat-összehasonlításkor, ami lehetővé teszi a lap változatainak kiválasztását és összehasonlítását",
 	"revisionslider-toggle-label": "Laptörténet interaktív böngészése",
 	"revisionslider-page-size": "$1 {{PLURAL:$2|bájt}}",
@@ -25,6 +26,10 @@
 	"revisionslider-arrow-tooltip-newer": "Újabb változatok",
 	"revisionslider-arrow-tooltip-older": "Régebbi változatok",
 	"revisionslider-show-help-tooltip": "Súgószöveg megjelenítése",
+	"revisionslider-help-dialog-slide1": "A Lapváltozatcsúszka megkönnyíti a lapváltozatok közötti navigációt és azok összehasonlítását a változatok közötti eltéréseket megjelenítő lapon. A kiterjesztés a német nyelvű közösség technikai kívánságlistáján szereplő [//meta.wikimedia.org/wiki/WMDE_Technical_Wishes/RevisionSlider közösségi kívánság] alapján készült. Visszajelzéseidet [//www.mediawiki.org/wiki/Extension_talk:RevisionSlider itt] várjuk.",
+	"revisionslider-help-dialog-slide2": "Minden oszlop egy-egy lapváltozatot jelöl. A felső oszlopok a lap méretének növekedését, az alsók pedig a csökkenését mutatják. A képen az 1. lapváltozat tartalom hozzáadását, míg a 2. lapváltozat tartalom eltávolítását jelzi.",
+	"revisionslider-help-dialog-slide3a": "Adott lapváltozatok összehasonlításához válaszd ki őket a két színes csúszkagomb segítségével.\n\nA felső csúszkagomb az újabb, az alsó pedig a régebbi lapváltozatot jelöli.\n\nA csúszkagombokat húzással vagy a csúszka sávjára kattintva mozgathatod.",
+	"revisionslider-help-dialog-slide4": "A vissza- és előre mutató nyilakkal lépkedhetsz a laptörténetben, és megjelenítheted a régebbi és újabb lapváltozatokat.",
 	"revisionslider-tutorial": "Lapváltozatcsúszka – bemutató",
 	"revisionslider-previous-dialog": "Előző",
 	"revisionslider-next-dialog": "Következő",
