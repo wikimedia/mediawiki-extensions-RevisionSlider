@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"revisionslider-preference-disable": "ریویژن سلائیڈر نہ ݙکھاؤ",
+	"revisionslider-desc": "ہک سلائیڈر ݙکھاوے ہے جیہڑا فرق صفحے تے ریویژناں منتخب تے موازنہ کرݨ ݙیندا ہے",
+	"revisionslider-toggle-label": "تاریخ تعاملی طور تے براؤز کرو",
+	"revisionslider-page-size": "$1 {{PLURAL:$2|بائٹ|بائٹس}}",
+	"revisionslider-change-size": "$1 {{PLURAL:$3|بائٹ|بائٹس}}",
+	"revisionslider-label-date": "تاریخ",
+	"revisionslider-label-page-size": "صفحہ حجم",
+	"revisionslider-label-change-size": "تبدیلی حجم",
+	"revisionslider-label-comment": "ترمیم خلاصہ",
+	"revisionslider-label-username": "{{GENDER:$1|ورتکار ناں}}",
+	"revisionslider-minoredit": "ایہ معمولی ترمیم ہے",
+	"revisionslider-loading-failed": "ریویژن سلائیڈر لوڈ نئیں تھی سڳیا۔",
+	"revisionslider-toggle-title-expand": "ریویژن سلائیڈر کھولو",
+	"revisionslider-toggle-title-collapse": "ریویژن سلائیڈر بند کرو",
+	"revisionslider-turn-on-auto-expand-title": "ریویژن سلائیڈر ہمیشہ پھیلاؤ",
+	"revisionslider-turn-off-auto-expand-title": "ریویژن سلائیڈر خودکار طور تے نہ پھیلاؤ",
+	"revisionslider-arrow-tooltip-newer": "نویاں ریویژناں ݙیکھو",
+	"revisionslider-arrow-tooltip-older": "پراݨیاں ریویژناں ݙیکھو",
+	"revisionslider-show-help-tooltip": "مدد متن ݙکھاؤ",
+	"revisionslider-help-dialog-slide1": "ریویژن سلائیڈر تہاکوں فرق صفحے تے ریویژناں وچ گھمݨ تے انہاں دا موازنہ کرݨ وچ مدد کریندا ہے۔ ایہ جرمن بولݨ آلی کمیونٹی دی تکنیکی خواہش فہرست توں ہک [[//meta.wikimedia.org/wiki/WMDE_Technical_Wishes/RevisionSlider کمیونٹی خواہش]] تے مبنی ہے۔ رائے ٻہوں قدر دانی نال قبول کیتی ویندی ہے [[//www.mediawiki.org/wiki/Extension_talk:RevisionSlider اتھاں]]۔",
+	"revisionslider-help-dialog-slide2": "ہر بار ہک صفحہ ریویژن دی نمائندگی کریندا ہے۔ اُتے آلاں باراں صفحے دے حجم وچ وادھا ݙکھاوے ہن، ہیٹھ آلاں باراں کمی ݙکھاوے ہن۔ تصویر وچ، ریویژن 1 شامل مواد دی نمائندگی کریندی ہے، جݙاں جو ریویژن 2 مواد ہٹاوݨ دی نمائندگی کریندی ہے۔",
+	"revisionslider-help-dialog-slide3a": "کجھ ریویژناں دا موازنہ کرݨ کیتے، ݙو رنگاں آلے نوب ورت کے ریویژناں منتخب کرو۔\n\nاُتے آلا نوب نویں ریویژن کوں کنٹرول کریندا ہے، ہیٹھ آلا نوب پراݨی ریویژن نال ملدا ہے۔\n\nنوباں کوں ڈریگ اینڈ ڈراپ یا سلائیڈر لائن تے کلک کر کے ہلاؤ۔",
+	"revisionslider-help-dialog-slide4": "ریویژن تاریخ وچ ہلݨ تے پراݨیاں تے نویاں ریویژناں ݙکھاوݨ کیتے پچھلے تے اڳلے تیر ورتو۔",
+	"revisionslider-tutorial": "ریویژن سلائیڈر سبق",
+	"revisionslider-previous-dialog": "پچھلا",
+	"revisionslider-next-dialog": "اڳلا",
+	"revisionslider-close-dialog": "بند کرو"
+}
