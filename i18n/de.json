@@ -10,7 +10,7 @@
 			"ThePiscin"
 		]
 	},
-	"revisionslider": "Versionsblätterer",
+	"revisionslider": "RevisionSlider",
 	"revisionslider-preference-disable": "Versionsblätterer deaktivieren",
 	"revisionslider-desc": "Bietet eine Navigationsleiste, mit der das Auswählen und Vergleichen von Versionen in einer Vergleichsansicht einfacher möglich wird",
 	"revisionslider-toggle-label": "Versionsgeschichte interaktiv durchsuchen",
